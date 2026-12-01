@@ -4,32 +4,28 @@
   <img src="https://img.shields.io/badge/Phitron-DSA%20Course-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Batch-10-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Learning-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge" />
 </p>
 
 ## 👋 About This Repository
 
 Welcome to my **C++ Programming & DSA Journey!**
 
-This repository documents my learning journey through the **Introduction to C++ for DSA – Phitron Batch 10** course.
-
-Here, I will upload my daily coding practice, problem-solving solutions, course exercises, and assignments.
-
-My goal is to develop strong problem-solving skills, master C++, and build a solid foundation in Data Structures and Algorithms (DSA).
+This repository documents my daily progress through the **Introduction to C++ for DSA – Phitron Batch 10** course. Here, I upload module-wise practice codes, problem-solving solutions, practice day exercises, and exam submissions as I build a strong foundation in C++ and Data Structures & Algorithms (DSA).
 
 ---
 
 ## 🎓 Course Information
 
 | Attribute | Details |
-|---|---|
-| Course | Introduction to C++ for DSA |
-| Platform | Phitron |
-| Batch | Batch 10 |
-| Programming Language | C++ |
-| IDE | Visual Studio Code |
-| Version Control | Git & GitHub |
-| Main Goal | DSA & Problem Solving |
+| :--- | :--- |
+| **Course** | Introduction to C++ for DSA |
+| **Platform** | Phitron |
+| **Batch** | Batch 10 |
+| **Programming Language** | C++ |
+| **IDE** | Visual Studio Code (with CPH & WSL) |
+| **Version Control** | Git & GitHub |
+| **Main Goal** | C++ Mastery, DSA & Problem Solving |
 
 ---
 
@@ -38,88 +34,62 @@ My goal is to develop strong problem-solving skills, master C++, and build a sol
 <p>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ubuntu_WSL-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---
 
-## 📚 Learning Roadmap & Progress
+## 📅 Course Schedule & Module Progress
 
-- [ ] C++ Basic Syntax
-- [ ] Variables and Data Types
-- [ ] Input and Output
-- [ ] Operators and Conditional Statements
-- [ ] Loops
-- [ ] Functions
-- [ ] Arrays and Strings
-- [ ] Pointers and References
-- [ ] Object-Oriented Programming (OOP)
-- [ ] STL (Standard Template Library)
-- [ ] Vector and Pair
-- [ ] Stack and Queue
-- [ ] Linked List
-- [ ] Searching and Sorting
-- [ ] Basic Data Structures & Algorithms
-
-*Note: This is my learning roadmap. I will update the checklist as I complete each topic.*
+| Week | Date | Module / Milestone | Status |
+| :--- | :--- | :--- | :--- |
+| **Week 1** | Nov 21 | Module 01: Basic C++ | ✅ Completed |
+| **Week 1** | Nov 22 | Module 02: Dynamic Memory Allocation + Module 2.5 (Practice Day 01) | ✅ Completed |
+| **Week 1** | Nov 25 | Module 03: Class and Object in C++ | ✅ Completed |
+| **Week 1** | Nov 26 | Module 3.5: Practice Day 02 | ✅ Completed |
+| **Week 1** | Nov 27 | **Module 04: Mid Term Exam** | ✅ Completed |
+| **Week 2** | Nov 28 | Module 05: String Class in C++ | ✅ Completed |
+| **Week 2** | Nov 29 | Module 06: More about Class and String | ✅ Completed |
+| **Week 2** | Nov 30 | Module 6.5: Practice Day 01 | ✅ Completed |
+| **Week 2** | Dec 01 | Module 07: Array of Objects | 🔄 In Progress |
+| **Week 2** | Dec 02 | Module 7.5: Practice Day 02 | ⏳ Upcoming |
+| **Week 2** | Dec 03 | **Module 08: Final Exam** | ⏳ Upcoming |
 
 ---
 
-## 📂 Repository Contents
+## 📚 Course Syllabus Checklist
 
-This repository will contain:
+- [x] Basic C++ Syntax, I/O, Typecasting & Built-in Functions (`min`, `max`, `swap`)
+- [x] Dynamic Memory Allocation (`new`, `delete`, Dynamic Arrays)
+- [x] Classes, Objects, Constructors & `this` Pointer
+- [x] Sorting Arrays (`std::sort`) & Returning Objects from Functions
+- [x] Mid Term Exam
+- [x] C++ `std::string` Class, Iterators & Modifiers
+- [x] Stringstream, Range-based `for` Loop & Function Inside Class
+- [ ] Array of Objects & Custom Comparison Functions (`cmp`)
+- [ ] Counting Sort & Object Manipulation
+- [ ] Final Exam
 
-- **Daily Practice:** C++ coding exercises.
-- **Problem Solving:** Solutions to programming problems.
-- **Course Modules:** Module-wise practice codes.
-- **Assignments:** Course assignments and tasks.
-- **DSA Practice:** Data Structures and Algorithms exercises.
-
----
-
-## 🎯 My Learning Goals
-
-- Master C++ programming fundamentals.
-- Improve logical thinking and problem-solving.
-- Understand Object-Oriented Programming.
-- Learn STL and its practical applications.
-- Build a strong foundation in Data Structures and Algorithms.
-- Prepare for Competitive Programming.
-- Become a better Software Engineer.
+*Note: This checklist reflects the **Introduction to C++ for DSA** curriculum and is updated as I complete each module.*
 
 ---
 
-## 📊 GitHub Statistics
+## 📂 Repository Structure
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=code-with-tarek&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-tarek&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=code-with-tarek&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/code-with-tarek">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/code-with-tarek?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>💻 Learning • Practicing • Problem Solving • Growing 🚀</b>
-  <br><b
+```text
+├── Week-01/
+│   ├── Module-01-Basic-CPP/
+│   ├── Module-02-Dynamic-Memory/
+│   ├── Module-2.5-Practice-Day-01/
+│   ├── Module-03-Class-And-Object/
+│   ├── Module-3.5-Practice-Day-02/
+│   └── Module-04-Mid-Term-Exam/
+└── Week-02/
+    ├── Module-05-String-Class/
+    ├── Module-06-More-About-Class-String/
+    ├── Module-6.5-Practice-Day-01/
+    ├── Module-07-Array-Of-Objects/
+    ├── Module-7.5-Practice-Day-02/
+    └── Module-08-Final-Exam/
