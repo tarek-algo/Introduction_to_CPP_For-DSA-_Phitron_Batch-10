@@ -1,10 +1,19 @@
 # 🚀 Introduction to C++ for DSA – Phitron Batch 10
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,50:075985,100:06B6D4&height=200&section=header&text=INTRODUCTION%20TO%20C%2B%2B&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=PHITRON%20BATCH%2010%20%7C%20DSA%20JOURNEY&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:061A2B,50:075985,100:06B6D4\&height=200\&section=header\&text=INTRODUCTION%20TO%20C%2B%2B\&fontSize=35\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=PHITRON%20BATCH%2010%20%7C%20DSA%20JOURNEY\&descAlignY=60\&descSize=16)" width="100%" alt="Introduction to C++ Header"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,100:06B6D4&height=200&section=header&text=INTRODUCTION%20TO%20C%2B%2B&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=PHITRON%20BATCH%2010%20%7C%20DSA%20JOURNEY&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:061A2B,100:06B6D4\&height=200\&section=header\&text=INTRODUCTION%20TO%20C%2B%2B\&fontSize=35\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=PHITRON%20BATCH%2010%20%7C%20DSA%20JOURNEY\&descAlignY=60\&descSize=16)" width="100%" alt="Introduction to C++ Banner"/>
+\</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C%2B%2B-06B6D4?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/Language-C%2B%2B-06B6D4?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++"/>   \<img src="[https://img.shields.io/badge/Course-Phitron-0891B2?style=for-the-badge](https://img.shields.io/badge/Course-Phitron-0891B2?style=for-the-badge)" alt="Phitron"/>   \<img src="[https://img.shields.io/badge/Batch-10-155E75?style=for-the-badge](https://img.shields.io/badge/Batch-10-155E75?style=for-the-badge)" alt="Batch 10"/>   \<img src="[https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge](https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge)" alt="Completed"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Language-C%2B%2B-06B6D4?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/Language-C%2B%2B-06B6D4?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++"/>
+&#x20; \<img src="[https://img.shields.io/badge/Course-Phitron-0891B2?style=for-the-badge](https://img.shields.io/badge/Course-Phitron-0891B2?style=for-the-badge)" alt="Phitron"/>
+&#x20; \<img src="[https://img.shields.io/badge/Batch-10-155E75?style=for-the-badge](https://img.shields.io/badge/Batch-10-155E75?style=for-the-badge)" alt="Batch 10"/>
+&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge](https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge)" alt="Completed"/>
+\</p>
 
-\<p align="center">   \<b>⚡ Learn • Practice • Code • Solve • Improve\</b> \</p>
+\<p align="center">
+&#x20; \<b>⚡ LEARN • PRACTICE • CODE • SOLVE • IMPROVE\</b>
+\</p>
 
 ---
 
@@ -16,34 +25,36 @@ This repository documents my learning journey through the **Introduction to C++ 
 
 Here, I maintain module-wise practice codes, problem-solving solutions, practice day exercises, and exam submissions.
 
-My main objective is to develop a strong foundation in C++, understand Object-Oriented Programming, and prepare for Data Structures & Algorithms (DSA) and Competitive Programming.
+My main objective is to build a strong foundation in C++, understand Object-Oriented Programming, and prepare for Data Structures & Algorithms (DSA) and Competitive Programming.
 
 ---
 
 ## 🎓 Course Information
 
-| Attribute             | Details                                |
-| :-------------------- | :------------------------------------- |
-| Course                | Introduction to C++ for DSA            |
-| Platform              | Phitron                                |
-| Batch                 | Batch 10                               |
-| Programming Language  | C++                                    |
-| IDE                   | Visual Studio Code                     |
-| Operating Environment | Windows / Ubuntu WSL                   |
-| Version Control       | Git & GitHub                           |
-| Main Goal             | C++ Programming, DSA & Problem Solving |
+| Attribute             | Details                            |
+| :-------------------- | :--------------------------------- |
+| Course                | Introduction to C++ for DSA        |
+| Platform              | Phitron                            |
+| Batch                 | Batch 10                           |
+| Language              | C++                                |
+| IDE                   | Visual Studio Code                 |
+| Operating Environment | Windows / Ubuntu WSL               |
+| Version Control       | Git & GitHub                       |
+| Main Goal             | C++ Mastery, DSA & Problem Solving |
 
 ---
 
 ## 📊 Course Progress
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Course_Progress-100%25-06B6D4?style=for-the-badge](https://img.shields.io/badge/Course_Progress-100%25-06B6D4?style=for-the-badge)" alt="Course Progress"/>
-&#x20; \<img src="[https://img.shields.io/badge/Modules-8%2F8-16A34A?style=for-the-badge](https://img.shields.io/badge/Modules-8%2F8-16A34A?style=for-the-badge)" alt="Modules Completed"/>
-&#x20; \<img src="[https://img.shields.io/badge/Assignments-Completed-0891B2?style=for-the-badge](https://img.shields.io/badge/Assignments-Completed-0891B2?style=for-the-badge)" alt="Assignments"/>
+&#x20; \<img src="[https://img.shields.io/badge/COURSE%20PROGRESS-100%25-06B6D4?style=for-the-badge](https://img.shields.io/badge/COURSE%20PROGRESS-100%25-06B6D4?style=for-the-badge)" alt="100% Progress"/>
+&#x20; \<img src="[https://img.shields.io/badge/MODULES-8%2F8-16A34A?style=for-the-badge](https://img.shields.io/badge/MODULES-8%2F8-16A34A?style=for-the-badge)" alt="8 Modules Completed"/>
+&#x20; \<img src="[https://img.shields.io/badge/ASSIGNMENTS-COMPLETED-0891B2?style=for-the-badge](https://img.shields.io/badge/ASSIGNMENTS-COMPLETED-0891B2?style=for-the-badge)" alt="Assignments Completed"/>
 \</p>
 
-\<p align="center">   \<img src="[https://progress-bar.dev/100/?width=500&color=06B6D4&title=Course%20Completion](https://progress-bar.dev/100/?width=500\&color=06B6D4\&title=Course%20Completion)" alt="100% Course Completion"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://progress-bar.dev/100/?width=500&color=06B6D4&title=Course%20Completion](https://progress-bar.dev/100/?width=500\&color=06B6D4\&title=Course%20Completion)" alt="Course Progress Bar"/>
+\</p>
 
 | Statistics      | Progress |
 | :-------------- | :------: |
@@ -57,9 +68,16 @@ My main objective is to develop a strong foundation in C++, understand Object-Or
 
 ## 🛠️ Technologies & Tools
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=cpp,vscode,git,github,ubuntu&theme=dark](https://skillicons.dev/icons?i=cpp,vscode,git,github,ubuntu\&theme=dark)" alt="Technologies and Tools"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,vscode,git,github,ubuntu&theme=dark](https://skillicons.dev/icons?i=cpp,vscode,git,github,ubuntu\&theme=dark)" alt="C++ VS Code Git GitHub Ubuntu"/>
+\</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/C%2B%2B-Programming-06B6D4?style=flat-square&logo=cplusplus](https://img.shields.io/badge/C%2B%2B-Programming-06B6D4?style=flat-square\&logo=cplusplus)" alt="C++"/>   \<img src="[https://img.shields.io/badge/VS_Code-Code_Editor-007ACC?style=flat-square&logo=visualstudiocode](https://img.shields.io/badge/VS_Code-Code_Editor-007ACC?style=flat-square\&logo=visualstudiocode)" alt="VS Code"/>   \<img src="[https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square\&logo=git)" alt="Git"/>   \<img src="[https://img.shields.io/badge/GitHub-Code_Hosting-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Code_Hosting-181717?style=flat-square\&logo=github)" alt="GitHub"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-Programming-06B6D4?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-Programming-06B6D4?style=flat-square\&logo=cplusplus\&logoColor=white)" alt="C++"/>
+&#x20; \<img src="[https://img.shields.io/badge/VS%20Code-Editor-007ACC?style=flat-square&logo=visualstudiocode](https://img.shields.io/badge/VS%20Code-Editor-007ACC?style=flat-square\&logo=visualstudiocode)" alt="VS Code"/>
+&#x20; \<img src="[https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square\&logo=git)" alt="Git"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=flat-square\&logo=github)" alt="GitHub"/>
+\</p>
 
 ---
 
@@ -151,20 +169,17 @@ Introduction_to_CPP_For-DSA-_Phitron_Batch-10/
 ## 📈 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=tarek-algo&show_icons=true&theme=tokyonight&hide_border=true&title_color=06B6D4&icon_color=06B6D4](https://github-readme-stats.vercel.app/api?username=tarek-algo\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=06B6D4\&icon_color=06B6D4)" height="170" alt="GitHub Statistics"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=tarek-algo&show_icons=true&theme=tokyonight&hide_border=true&title_color=06B6D4&icon_color=06B6D4](https://github-readme-stats.vercel.app/api?username=tarek-algo\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=06B6D4\&icon_color=06B6D4)" width="49%" alt="GitHub Stats"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tarek-algo&layout=compact&theme=tokyonight&hide_border=true&title_color=06B6D4](https://github-readme-stats.vercel.app/api/top-langs/?username=tarek-algo\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=06B6D4)" width="49%" alt="Top Languages"/>
 \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tarek-algo&layout=compact&theme=tokyonight&hide_border=true&title_color=06B6D4](https://github-readme-stats.vercel.app/api/top-langs/?username=tarek-algo\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=06B6D4)" height="170" alt="Top Languages"/>
-\</p>
-
-### 🔥 GitHub Contribution Streak
+### 🔥 Contribution Streak
 
 \<p align="center">
 &#x20; \<img src="[https://streak-stats.demolab.com?user=tarek-algo&theme=tokyonight&hide_border=true&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4](https://streak-stats.demolab.com?user=tarek-algo\&theme=tokyonight\&hide_border=true\&ring=06B6D4\&fire=06B6D4\&currStreakLabel=06B6D4)" width="80%" alt="GitHub Streak"/>
 \</p>
 
-### 📊 Contribution Activity
+### 📊 Contribution Graph
 
 \<p align="center">
 &#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tarek-algo&bg_color=0d1117&color=06B6D4&line=0891B2&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=tarek-algo\&bg_color=0d1117\&color=06B6D4\&line=0891B2\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" alt="Contribution Graph"/>
@@ -174,16 +189,18 @@ Introduction_to_CPP_For-DSA-_Phitron_Batch-10/
 
 ## 🏆 Competitive Programming
 
-Completing this course is an important step in my journey toward becoming a Competitive Programmer.
+My goal is to become a better Competitive Programmer through consistent practice and problem-solving.
 
 \<p align="center">
 &#x20; \<a href="[https://codeforces.com/profile/tarek_algo](https://codeforces.com/profile/tarek_algo)">
-&#x20;   \<img src="[https://img.shields.io/badge/Codeforces-tarek__algo-06B6D4?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-tarek__algo-06B6D4?style=for-the-badge\&logo=codeforces\&logoColor=white)" alt="Codeforces Profile"/>
+&#x20;   \<img src="[https://img.shields.io/badge/CODEFORCES-tarek__algo-06B6D4?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/CODEFORCES-tarek__algo-06B6D4?style=for-the-badge\&logo=codeforces\&logoColor=white)" alt="Codeforces Profile"/>
 &#x20; \</a>
 \</p>
 
-- **Codeforces:** [tarek_algo](https://codeforces.com/profile/tarek_algo)
-- **GitHub:** [tarek-algo](https://github.com/tarek-algo)
+| Platform   | Profile                                                 |
+| :--------- | :------------------------------------------------------ |
+| GitHub     | [tarek-algo](https://github.com/tarek-algo)             |
+| Codeforces | [tarek_algo](https://codeforces.com/profile/tarek_algo) |
 
 ### Current Focus
 
@@ -242,17 +259,10 @@ My next learning steps:
 
 ## 👨‍💻 Author
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge\&logo=github\&logoColor=white)" alt="Developer Tarek Rahman"/> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge\&logo=github\&logoColor=white)" alt="Tarek Rahman"/> \</p>
 
-\<p align="center">   \<a href="[https://github.com/tarek-algo](https://github.com/tarek-algo)">     \<img src="[https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>   \</a>   \<a href="[https://codeforces.com/profile/tarek_algo](https://codeforces.com/profile/tarek_algo)">     \<img src="[https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge\&logo=codeforces)" alt="Codeforces Profile"/>   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/tarek-algo](https://github.com/tarek-algo)">     \<img src="[https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a>   \<a href="[https://codeforces.com/profile/tarek_algo](https://codeforces.com/profile/tarek_algo)">     \<img src="[https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge\&logo=codeforces)" alt="Codeforces"/>   \</a> \</p>
 
 \<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:061A2B,100:06B6D4\&height=120\&section=footer)" width="100%" alt="Footer Banner"/> \</p>
 
-\<p align="center">
-&#x20; \<b>⚡ Keep Learning | Keep Coding | Keep Growing 🚀\</b>
-\</p>
-
-
-
-<p align="center">
-  <
+\<p align="center">   \<b>⚡ KEEP LEARNING | KEEP CODING | KEEP GROWING 🚀\</b> \</p>
