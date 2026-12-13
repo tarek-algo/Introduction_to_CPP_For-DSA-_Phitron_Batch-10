@@ -1,4 +1,8 @@
-# 🚀 Introduction to C++ for DSA – Phitron Batch 10
+# 🚀 Introduction to C++ for DSA
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+![Phitron](https://img.shields.io/badge/Phitron-Batch%2010-06B6D4?style=for-the-badge)# 🚀 Introduction to C++ for DSA – Phitron Batch 10
 
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,100:06B6D4&height=200&section=header&text=INTRODUCTION%20TO%20C%2B%2B&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=PHITRON%20BATCH%2010%20%7C%20DSA%20JOURNEY&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:061A2B,100:06B6D4\&height=200\&section=header\&text=INTRODUCTION%20TO%20C%2B%2B\&fontSize=35\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=PHITRON%20BATCH%2010%20%7C%20DSA%20JOURNEY\&descAlignY=60\&descSize=16)" width="100%" alt="Introduction to C++ Banner"/>
