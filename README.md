@@ -1,95 +1,286 @@
 # 🚀 Introduction to C++ for DSA – Phitron Batch 10
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Phitron-DSA%20Course-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Batch-10-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=venom&height=200&color=0:061A2B,50:075985,100:06B6D4&text=INTRODUCTION%20TO%20C%2B%2B&fontColor=FFFFFF&fontSize=34&fontAlignY=45&desc=PHITRON%20BATCH%2010%20%7C%20DSA%20JOURNEY&descSize=16&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=200\&color=0:061A2B,50:075985,100:06B6D4\&text=INTRODUCTION%20TO%20C%2B%2B\&fontColor=FFFFFF\&fontSize=34\&fontAlignY=45\&desc=PHITRON%20BATCH%2010%20%7C%20DSA%20JOURNEY\&descSize=16\&descAlignY=65\&animation=fadeIn)" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/LANGUAGE-C%2B%2B-06B6D4?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/LANGUAGE-C%2B%2B-06B6D4?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/COURSE-PHITRON-0891B2?style=for-the-badge](https://img.shields.io/badge/COURSE-PHITRON-0891B2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/BATCH-10-155E75?style=for-the-badge](https://img.shields.io/badge/BATCH-10-155E75?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-16A34A?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-16A34A?style=for-the-badge)" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>⚡ Learn • Practice • Code • Solve • Improve\</b>
+\</p>
+
+---
 
 ## 👋 About This Repository
 
 Welcome to my **C++ Programming & DSA Journey!**
 
-This repository documents my daily progress through the **Introduction to C++ for DSA – Phitron Batch 10** course. Here, I upload module-wise practice codes, problem-solving solutions, practice day exercises, and exam submissions as I build a strong foundation in C++ and Data Structures & Algorithms (DSA).
+This repository documents my learning journey through the **Introduction to C++ for DSA – Phitron Batch 10** course.
+
+Here, I maintain module-wise practice codes, problem-solving solutions, practice day exercises, and exam submissions.
+
+The main objective is to develop a strong foundation in C++, understand Object-Oriented Programming, and prepare for Data Structures & Algorithms (DSA) and Competitive Programming.
 
 ---
 
 ## 🎓 Course Information
 
-| Attribute | Details |
-| :--- | :--- |
-| **Course** | Introduction to C++ for DSA |
-| **Platform** | Phitron |
-| **Batch** | Batch 10 |
-| **Programming Language** | C++ |
-| **IDE** | Visual Studio Code (with CPH & WSL) |
-| **Version Control** | Git & GitHub |
-| **Main Goal** | C++ Mastery, DSA & Problem Solving |
+| Attribute             | Details                                |
+| :-------------------- | :------------------------------------- |
+| Course                | Introduction to C++ for DSA            |
+| Platform              | Phitron                                |
+| Batch                 | Batch 10                               |
+| Programming Language  | C++                                    |
+| IDE                   | Visual Studio Code                     |
+| Version Control       | Git & GitHub                           |
+| Operating Environment | Windows / Ubuntu WSL                   |
+| Main Goal             | C++ Programming, DSA & Problem Solving |
+
+---
+
+## 📊 Course Progress
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/COURSE%20PROGRESS-100%25-16A34A?style=for-the-badge](https://img.shields.io/badge/COURSE%20PROGRESS-100%25-16A34A?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-0891B2?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-0891B2?style=for-the-badge)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://progress-bar.dev/100/?width=500&color=06B6D4&title=Course%20Completion](https://progress-bar.dev/100/?width=500\&color=06B6D4\&title=Course%20Completion)" />
+\</p>
+
+| Statistics      |  Progress |
+| :-------------- | :-------: |
+| Course Weeks    |     2     |
+| Main Modules    |     8     |
+| Practice Days   |     4     |
+| Exams           |     2     |
+| Course Schedule | Completed |
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu_WSL-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,vscode,git,github,ubuntu&theme=dark](https://skillicons.dev/icons?i=cpp,vscode,git,github,ubuntu\&theme=dark)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-Programming-06B6D4?style=flat-square&logo=cplusplus](https://img.shields.io/badge/C%2B%2B-Programming-06B6D4?style=flat-square\&logo=cplusplus)" />
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-Code_Editor-007ACC?style=flat-square&logo=visualstudiocode](https://img.shields.io/badge/VS_Code-Code_Editor-007ACC?style=flat-square\&logo=visualstudiocode)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square\&logo=git)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Code_Hosting-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Code_Hosting-181717?style=flat-square\&logo=github)" />
+\</p>
 
 ---
 
 ## 📅 Course Schedule & Module Progress
 
-| Week | Date | Module / Milestone | Status |
-| :--- | :--- | :--- | :--- |
-| **Week 1** | Nov 21 | Module 01: Basic C++ | ✅ Completed |
-| **Week 1** | Nov 22 | Module 02: Dynamic Memory Allocation + Module 2.5 (Practice Day 01) | ✅ Completed |
-| **Week 1** | Nov 25 | Module 03: Class and Object in C++ | ✅ Completed |
-| **Week 1** | Nov 26 | Module 3.5: Practice Day 02 | ✅ Completed |
-| **Week 1** | Nov 27 | **Module 04: Mid Term Exam** | ✅ Completed |
-| **Week 2** | Nov 28 | Module 05: String Class in C++ | ✅ Completed |
-| **Week 2** | Nov 29 | Module 06: More about Class and String | ✅ Completed |
-| **Week 2** | Nov 30 | Module 6.5: Practice Day 01 | ✅ Completed |
-| **Week 2** | Dec 01 | Module 07: Array of Objects | ✅ Completed |
-| **Week 2** | Dec 02 | Module 7.5: Practice Day 02 | ✅ Completed |
-| **Week 2** | Dec 03 | **Module 08: Final Exam** | ✅ Completed |
+### 🔹 Week 01
+
+|  Date  | Module / Milestone                   | Status |
+| :----: | ------------------------------------ | :----: |
+| Nov 21 | Module 01: Basic C++                 |    ✅   |
+| Nov 22 | Module 02: Dynamic Memory Allocation |    ✅   |
+| Nov 22 | Module 2.5: Practice Day 01          |    ✅   |
+| Nov 25 | Module 03: Class and Object in C++   |    ✅   |
+| Nov 26 | Module 3.5: Practice Day 02          |    ✅   |
+| Nov 27 | Module 04: Mid Term Exam             |    ✅   |
+
+### 🔹 Week 02
+
+|  Date  | Module / Milestone                     | Status |
+| :----: | -------------------------------------- | :----: |
+| Nov 28 | Module 05: String Class in C++         |    ✅   |
+| Nov 29 | Module 06: More about Class and String |    ✅   |
+| Nov 30 | Module 6.5: Practice Day 01            |    ✅   |
+| Dec 01 | Module 07: Array of Objects            |    ✅   |
+| Dec 02 | Module 7.5: Practice Day 02            |    ✅   |
+| Dec 03 | Module 08: Final Exam                  |    ✅   |
+
+### 📌 Progress Legend
+
+- ⬜ Not Started
+- 🟡 In Progress
+- ✅ Completed
 
 ---
 
 ## 📚 Course Syllabus Checklist
 
-- [x] Basic C++ Syntax, I/O, Typecasting & Built-in Functions (`min`, `max`, `swap`)
-- [x] Dynamic Memory Allocation (`new`, `delete`, Dynamic Arrays)
-- [x] Classes, Objects, Constructors & `this` Pointer
-- [x] Sorting Arrays (`std::sort`) & Returning Objects from Functions
-- [x] Mid Term Exam
-- [x] C++ `std::string` Class, Iterators & Modifiers
-- [x] Stringstream, Range-based `for` Loop & Function Inside Class
-- [x] Array of Objects & Custom Comparison Functions (`cmp`)
-- [x] Counting Sort & Object Manipulation
-- [x] Final Exam
+### Week 01 – C++ Fundamentals
 
-*Note: This checklist reflects the **Introduction to C++ for DSA** curriculum and is updated as I complete each module.*
+- [x] Basic C++ Syntax
+- [x] Input and Output
+- [x] Typecasting
+- [x] Built-in Functions (`min`, `max`, `swap`)
+- [x] Dynamic Memory Allocation (`new`, `delete`)
+- [x] Dynamic Arrays
+- [x] Classes and Objects
+- [x] Constructors
+- [x] `this` Pointer
+- [x] Sorting Arrays (`std::sort`)
+- [x] Returning Objects from Functions
+- [x] Mid Term Exam
+
+### Week 02 – Strings & Object Manipulation
+
+- [x] C++ `std::string` Class
+- [x] String Iterators
+- [x] String Modifiers
+- [x] Stringstream
+- [x] Range-based `for` Loop
+- [x] Function Inside Class
+- [x] Array of Objects
+- [x] Custom Comparison Functions (`cmp`)
+- [x] Counting Sort
+- [x] Object Manipulation
+- [x] Final Exam
 
 ---
 
 ## 📂 Repository Structure
 
 ```text
+Introduction_to_CPP_For-DSA-_Phitron_Batch-10/
+│
 ├── Week-01/
+│   │
 │   ├── Module-01-Basic-CPP/
+│   │
 │   ├── Module-02-Dynamic-Memory/
+│   │
 │   ├── Module-2.5-Practice-Day-01/
+│   │
 │   ├── Module-03-Class-And-Object/
+│   │
 │   ├── Module-3.5-Practice-Day-02/
+│   │
 │   └── Module-04-Mid-Term-Exam/
-└── Week-02/
-    ├── Module-05-String-Class/
-    ├── Module-06-More-About-Class-String/
-    ├── Module-6.5-Practice-Day-01/
-    ├── Module-07-Array-Of-Objects/
-    ├── Module-7.5-Practice-Day-02/
-    └── Module-08-Final-Exam/
+│
+├── Week-02/
+│   │
+│   ├── Module-05-String-Class/
+│   │
+│   ├── Module-06-More-About-Class-String/
+│   │
+│   ├── Module-6.5-Practice-Day-01/
+│   │
+│   ├── Module-07-Array-Of-Objects/
+│   │
+│   ├── Module-7.5-Practice-Day-02/
+│   │
+│   └── Module-08-Final-Exam/
+│
+└── README.md
+```
+
+---
+
+## 📈 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=tarek-algo&show_icons=true&theme=tokyonight&hide_border=true&title_color=06B6D4&icon_color=06B6D4](https://github-readme-stats.vercel.app/api?username=tarek-algo\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=06B6D4\&icon_color=06B6D4)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tarek-algo&layout=compact&theme=tokyonight&hide_border=true&title_color=06B6D4](https://github-readme-stats.vercel.app/api/top-langs/?username=tarek-algo\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=06B6D4)" height="165" /> \</p>
+
+### 🔥 Contribution Streak
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=tarek-algo&theme=tokyonight&hide_border=true&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4](https://streak-stats.demolab.com?user=tarek-algo\&theme=tokyonight\&hide_border=true\&ring=06B6D4\&fire=06B6D4\&currStreakLabel=06B6D4)" width="70%" /> \</p>
+
+### 📊 Contribution Graph
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tarek-algo&bg_color=0d1117&color=06B6D4&line=0891B2&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=tarek-algo\&bg_color=0d1117\&color=06B6D4\&line=0891B2\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" /> \</p>
+
+---
+
+## 🏆 Competitive Programming
+
+Completing this course is an important step in my journey toward becoming a Competitive Programmer.
+
+\<p align="center">   \<a href="[https://codeforces.com/profile/tarek_algo](https://codeforces.com/profile/tarek_algo)">     \<img src="[https://img.shields.io/badge/CODEFORCES-tarek__algo-06B6D4?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/CODEFORCES-tarek__algo-06B6D4?style=for-the-badge\&logo=codeforces\&logoColor=white)" />   \</a> \</p>
+
+**Codeforces:** [tarek_algo](https://codeforces.com/profile/tarek_algo)
+
+**GitHub:** [tarek-algo](https://github.com/tarek-algo)
+
+### Current Focus
+
+- C++ Programming
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Problem Solving
+- Competitive Programming
+
+---
+
+## 📝 Learning Journey
+
+|  Date  | Learning Activities         | Status |
+| :----: | --------------------------- | :----: |
+| Nov 21 | Basic C++                   |    ✅   |
+| Nov 22 | Dynamic Memory + Practice   |    ✅   |
+| Nov 25 | Class and Object            |    ✅   |
+| Nov 26 | Practice Day 02             |    ✅   |
+| Nov 27 | Mid Term Exam               |    ✅   |
+| Nov 28 | String Class                |    ✅   |
+| Nov 29 | More about Class and String |    ✅   |
+| Nov 30 | Practice Day 01             |    ✅   |
+| Dec 01 | Array of Objects            |    ✅   |
+| Dec 02 | Practice Day 02             |    ✅   |
+| Dec 03 | Final Exam                  |    ✅   |
+
+---
+
+## 🎯 My Learning Goals
+
+- [x] Complete Introduction to C++ for DSA.
+- [x] Understand C++ fundamentals.
+- [x] Learn Dynamic Memory Allocation.
+- [x] Understand Classes and Objects.
+- [x] Practice String Manipulation.
+- [x] Learn Array of Objects.
+- [ ] Master Data Structures.
+- [ ] Improve Algorithmic Problem Solving.
+- [ ] Achieve higher Competitive Programming ratings.
+
+---
+
+## 🌱 What's Next?
+
+After completing Introduction to C++ for DSA, my next learning steps are:
+
+1. Basic Data Structures
+2. Algorithms
+3. STL and Advanced C++
+4. Competitive Programming
+5. Regular Problem Solving
+
+---
+
+## 👨‍💻 Author
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/tarek-algo](https://github.com/tarek-algo)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://codeforces.com/profile/tarek_algo](https://codeforces.com/profile/tarek_algo)">
+&#x20;   \<img src="[https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge\&logo=codeforces)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,100:06B6D4&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:061A2B,100:06B6D4\&height=100\&section=footer)" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>⚡ Keep Learning | Keep Coding | Keep Growing 🚀\</b>
+\</p>
