@@ -53,9 +53,9 @@ This repository documents my daily progress through the **Introduction to C++ fo
 | **Week 2** | Nov 28 | Module 05: String Class in C++ | ✅ Completed |
 | **Week 2** | Nov 29 | Module 06: More about Class and String | ✅ Completed |
 | **Week 2** | Nov 30 | Module 6.5: Practice Day 01 | ✅ Completed |
-| **Week 2** | Dec 01 | Module 07: Array of Objects | 🔄 In Progress |
-| **Week 2** | Dec 02 | Module 7.5: Practice Day 02 | ⏳ Upcoming |
-| **Week 2** | Dec 03 | **Module 08: Final Exam** | ⏳ Upcoming |
+| **Week 2** | Dec 01 | Module 07: Array of Objects | ✅ Completed |
+| **Week 2** | Dec 02 | Module 7.5: Practice Day 02 | ✅ Completed |
+| **Week 2** | Dec 03 | **Module 08: Final Exam** | ✅ Completed |
 
 ---
 
@@ -68,9 +68,9 @@ This repository documents my daily progress through the **Introduction to C++ fo
 - [x] Mid Term Exam
 - [x] C++ `std::string` Class, Iterators & Modifiers
 - [x] Stringstream, Range-based `for` Loop & Function Inside Class
-- [ ] Array of Objects & Custom Comparison Functions (`cmp`)
-- [ ] Counting Sort & Object Manipulation
-- [ ] Final Exam
+- [x] Array of Objects & Custom Comparison Functions (`cmp`)
+- [x] Counting Sort & Object Manipulation
+- [x] Final Exam
 
 *Note: This checklist reflects the **Introduction to C++ for DSA** curriculum and is updated as I complete each module.*
 
