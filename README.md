@@ -242,26 +242,16 @@ My next learning steps:
 
 ## 👨‍💻 Author
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge\&logo=github\&logoColor=white)" alt="Developer Tarek Rahman"/>
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/DEVELOPER-TAREK%20RAHMAN-0891B2?style=for-the-badge\&logo=github\&logoColor=white)" alt="Developer Tarek Rahman"/> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/tarek-algo](https://github.com/tarek-algo)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>
-&#x20; \</a>
-&#x20; \<a href="[https://codeforces.com/profile/tarek_algo](https://codeforces.com/profile/tarek_algo)">
-&#x20;   \<img src="[https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge\&logo=codeforces)" alt="Codeforces Profile"/>
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/tarek-algo](https://github.com/tarek-algo)">     \<img src="[https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-tarek--algo-0D1117?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>   \</a>   \<a href="[https://codeforces.com/profile/tarek_algo](https://codeforces.com/profile/tarek_algo)">     \<img src="[https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-tarek__algo-155E75?style=for-the-badge\&logo=codeforces)" alt="Codeforces Profile"/>   \</a> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:061A2B,100:06B6D4\&height=120\&section=footer)" width="100%" alt="Footer Banner"/>
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:061A2B,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:061A2B,100:06B6D4\&height=120\&section=footer)" width="100%" alt="Footer Banner"/> \</p>
 
 \<p align="center">
 &#x20; \<b>⚡ Keep Learning | Keep Coding | Keep Growing 🚀\</b>
 \</p>
+
 
 
 <p align="center">
